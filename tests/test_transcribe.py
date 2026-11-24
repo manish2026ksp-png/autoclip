@@ -112,4 +112,3 @@ def test_huggingface_local_cache_miss_gives_explicit_download_guidance(
         assert "never downloads models automatically" in str(exc)
     else:
         raise AssertionError("missing cached snapshot should give explicit download guidance")
-
