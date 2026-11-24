@@ -76,7 +76,9 @@ def test_missing_whisper_model_gives_explicit_download_guidance(tmp_path, monkey
     else:
         raise AssertionError("missing local model should fail with actionable guidance")
 
-def test_huggingface_local_cache_miss_gives_explicit_download_guidance(tmp_path, monkeypatch) -> None:
+def test_huggingface_local_cache_miss_gives_explicit_download_guidance(
+    tmp_path, monkeypatch
+) -> None:
     transcribe_module = importlib.import_module("autoclip.pipeline.transcribe")
 
     class LocalEntryNotFoundError(Exception):
